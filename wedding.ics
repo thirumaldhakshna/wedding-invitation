@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Wedding Letter//EN
+BEGIN:VEVENT
+UID:rabecca-richard-20261221@wedding-letter
+DTSTAMP:20261128T000000Z
+DTSTART:20261221T053000Z
+SUMMARY:Rabecca & Richard Philemon’s Wedding
+LOCATION:Raja Praba Mahal\, 5th Main Rd\, Gomatchipuram\, Madurai
+END:VEVENT
+END:VCALENDAR
